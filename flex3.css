@@ -1,0 +1,73 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.card1{
+    background-color: black;
+    color: aliceblue;
+    display: flex;
+    height: 80px;
+    justify-content: end;
+    align-items: center;
+    gap: 20px;
+     }
+.card2{
+    background-color: goldenrod;
+    color: white;
+    
+    height: 250px;
+
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    border: 20px;
+    flex-direction: column;
+    justify-content: center;
+    
+    cursor: pointer;
+}
+button{
+    background-color: blue;
+border-radius: 20px;
+}
+ .card2 > h1{
+text-align: center;
+
+}
+ .card2 {
+    text-align: center;
+ }
+ 
+ section{
+    height: 250px;
+    background-color: grey;
+flex-direction: row;
+justify-content: center;
+
+ }
+    
+ 
+ section > .card{
+    height: 200px;
+    width: 200px;
+    background-color: grey;
+    border-radius: 20px;
+    border: 5px solid black;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    display: inline-block;
+    justify-content: end;
+    padding: top;
+    
+ }
+img{
+
+    
+}
+ .card2 >button > .hoval{
+background-color: brown;
+}

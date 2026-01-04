@@ -1,0 +1,27 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box  ;
+}
+.inner{
+    height: 500px;
+    width: 500px;
+    border: 2px solid skyblue;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-around;
+    justify-content: space-evenly;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-direction: column-reverse;
+    justify-content:flex-end ;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+}
+.inner > .box{
+    height: 80px;
+    width: 80px;
+    border: 2px solid black;
+}

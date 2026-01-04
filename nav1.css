@@ -1,0 +1,32 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+nav{
+    background-color: #00ffff;
+    text-align: center;
+    display: flex;
+    height: 100px;
+    width:900px;
+    flex-direction: row;
+    justify-content: center;
+text-align: center;
+    justify-content:space-around ;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+ nav > ul {
+    display: flex;
+gap: 40px;
+
+ }
+ nav > ul >li{
+    list-style: none;
+    text-transform: uppercase;
+ }
+ button:hover{
+    background-color: blueviolet;
+    padding: 40px;
+ }
